@@ -5,23 +5,23 @@ class Dq < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/mazuninky/dq/releases/download/v2026.53.2/dq-2026.53.2-aarch64-apple-darwin.tar.gz"
-      sha256 "e5149db6ca383e411b51ca87de104bc45fdf419e8898c4c40848ab8f385adb3e"
+      url "https://github.com/mazuninky/dq/releases/download/v2026.53.3/dq-2026.53.3-aarch64-apple-darwin.tar.gz"
+      sha256 "2679f682b8d0fe38d5ebef4ee305ea7c0b10ee46cf6397607408263bc0171502"
     end
     on_intel do
-      url "https://github.com/mazuninky/dq/releases/download/v2026.53.2/dq-2026.53.2-x86_64-apple-darwin.tar.gz"
-      sha256 "df5a8f5d3cfa1cf75b4a82604210f1739049775312dd2ede24f53e44c0ce58c8"
+      url "https://github.com/mazuninky/dq/releases/download/v2026.53.3/dq-2026.53.3-x86_64-apple-darwin.tar.gz"
+      sha256 "675ab51ff1cc831ecd71a0d6bf785cb2f9534afb20791027989c7a4df76c83cc"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/mazuninky/dq/releases/download/v2026.53.2/dq-2026.53.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "730c6b75086fab24eb4001fb4b90288a8ec898b3b96b2b89152bf34fa8d61d35"
+      url "https://github.com/mazuninky/dq/releases/download/v2026.53.3/dq-2026.53.3-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "ec175c3b3804dea2fa4226174be41569a95311b9033612f0f3d5abcb28129f49"
     end
     on_arm do
-      url "https://github.com/mazuninky/dq/releases/download/v2026.53.2/dq-2026.53.2-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c921c90bbae09c6de0ea51f1e2950989ddf74889d008dbd0388fd8936ab7014c"
+      url "https://github.com/mazuninky/dq/releases/download/v2026.53.3/dq-2026.53.3-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "1169ecdd67122ca0bec8f8f72af0f859f3a3714e0a9be341b483d00e028505c6"
     end
   end
 
